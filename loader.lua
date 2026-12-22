@@ -1,9 +1,3 @@
--- loader.lua — загрузчик для esp.lua с GitHub
--- 1) Замени USER и REPO на свои (репозиторий должен быть ПУБЛИЧНЫМ)
--- 2) Закинь esp.lua и этот файл в репозиторий (ветка main)
--- 3) В экзекуторе запускай одну строку:
---    loadstring(game:HttpGet("https://raw.githubusercontent.com/USER/REPO/main/loader.lua"))()
-
 local USER = "gemer45000-bit"
 local REPO = "Esp-lockal-roblox"
 local BRANCH = "main"
